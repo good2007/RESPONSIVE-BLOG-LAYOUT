@@ -1,0 +1,123 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Responsive Blog Layout</title>
+    <link rel="stylesheet" href="styles.css">
+    
+</head>
+<body>
+    <header>
+        <div class="nav-container">
+            <a class="brand" href="#hero">BlogWave</a>
+            <button class="nav-toggle" aria-expanded="false" aria-label="Open navigation">☰ Menu</button>
+            <nav class="nav-links" aria-label="Main navigation">
+                <a href="#hero">Home</a>
+                <a href="#articles">Articles</a>
+                <a href="#about">About</a>
+                <a href="#contact">Subscribe</a>
+            </nav>
+        </div>
+    </header>
+
+    <section id="hero" class="hero">
+        <div class="hero-panel">
+            <div class="hero-copy">
+                <p style="text-transform: uppercase; letter-spacing: 0.2em; font-size: 0.78rem; color: var(--accent); margin: 0 0 1rem;">Featured content</p>
+                <h1>Professional blog layout built with flexbox for modern responsive reading.</h1>
+                <p>Clean typography, flexible cards, and a polished sidebar combine to create a layout that adapts smoothly across desktops, tablets, and phones.</p>
+                <a class="hero-cta" href="#contact">Explore stories</a>
+            </div>
+            <div class="hero-image">
+                <img src="https://images.unsplash.com/photo-1515378791036-0648a3ef77b2?auto=format&fit=crop&w=1200&q=80" alt="Blog workspace">
+            </div>
+        </div>
+    </section>
+
+    <main id="articles" class="content">
+        <section class="main">
+            <div class="card-grid">
+                <article class="card">
+                    <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=1200&q=80" alt="Design article">
+                    <div class="card-content">
+                        <span class="card-meta">Design</span>
+                        <h3 class="card-title">Creating a strong visual hierarchy for blog layouts</h3>
+                        <p class="card-text">Learn how spacing, typography, and imagery work together to keep readers engaged from headline to footer.</p>
+                        <div class="card-footer">
+                            <span>May 1, 2026</span>
+                            <span>5 min read</span>
+                        </div>
+                    </div>
+                </article>
+                <article class="card">
+                    <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1200&q=80" alt="Writing article">
+                    <div class="card-content">
+                        <span class="card-meta">Writing</span>
+                        <h3 class="card-title">How to write posts that convert casual visitors</h3>
+                        <p class="card-text">Structure your content for clarity and action, with copy that reads effortlessly on every device.</p>
+                        <div class="card-footer">
+                            <span>April 20, 2026</span>
+                            <span>6 min read</span>
+                        </div>
+                    </div>
+                </article>
+                <article class="card">
+                    <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1200&q=80" alt="Performance article">
+                    <div class="card-content">
+                        <span class="card-meta">Performance</span>
+                        <h3 class="card-title">Optimizing blog speed without compromising design</h3>
+                        <p class="card-text">Implement responsive image handling, lightweight styles, and smart loading techniques for fast user experiences.</p>
+                        <div class="card-footer">
+                            <span>March 30, 2026</span>
+                            <span>4 min read</span>
+                        </div>
+                    </div>
+                </article>
+                <article class="card">
+                    <img src="https://images.unsplash.com/photo-1515378791036-0648a3ef77b2?auto=format&fit=crop&w=1200&q=80" alt="Analytics article">
+                    <div class="card-content">
+                        <span class="card-meta">Strategy</span>
+                        <h3 class="card-title">Using analytics to shape your editorial calendar</h3>
+                        <p class="card-text">Find the metrics that matter and create a content plan that grows engagement month after month.</p>
+                        <div class="card-footer">
+                            <span>March 12, 2026</span>
+                            <span>7 min read</span>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+        <aside class="sidebar">
+            <section id="about" class="panel">
+                <h2>About this blog</h2>
+                <p>Responsive articles, polished components, and readability-first design help you build a professional publishing space fast.</p>
+            </section>
+            <section class="panel">
+                <h2>Popular tags</h2>
+                <ul>
+                    <li>UX design</li>
+                    <li>Content strategy</li>
+                    <li>Web performance</li>
+                    <li>Responsive layout</li>
+                </ul>
+            </section>
+            <section id="contact" class="panel">
+                <h2>Newsletter</h2>
+                <p>Subscribe for new posts delivered to your inbox every week.</p>
+            </section>
+        </aside>
+    </main>
+
+    <footer class="footer">
+        <div>© 2026 BlogWave. Crafted for modern responsive reading.</div>
+        <div class="footer-links">
+            <a href="#hero">Home</a>
+            <a href="#articles">Articles</a>
+            <a href="#contact">Subscribe</a>
+        </div>
+    </footer>
+
+</body>
+</html>
